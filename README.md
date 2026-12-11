@@ -50,3 +50,12 @@ Keep changes targeted, preserve the primary coordinates and thirty-edge topology
 The [Myathe Magick Atlas](https://myathemagick.com/system/atlas/) is the public reference for corridor names and system context. Atlas edge numbering differs from the app's edge array order: associate corridor records by their endpoint pair, not array position.
 
 See [Architecture](doc/ARCHITECTURE.md), [Crystal Grid](doc/CRYSTAL-GRID.md), [Roadmap](doc/ROADMAP.md), and [Changelog](doc/CHANGELOG.md) for implementation details and planned work, including selectable riftlines, richer site readings, and the Novelty Wave timeline.
+
+## Licence
+
+The code is licensed under the [GNU Affero General Public License v3](LICENSE). The Myathe Magick System
+content (text, data and documentation) is licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); see
+[`LICENSE-CONTENT.md`](LICENSE-CONTENT.md), which also lists what neither covers: the images
+in `images/`, some of which come from other sources and keep their own rights, and Astronomy Engine
+and Three.js (both MIT).
